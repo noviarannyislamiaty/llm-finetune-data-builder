@@ -1,0 +1,216 @@
+{
+  "inputs": {
+    "transcripts": 700,
+    "articles": 49
+  },
+  "pii_replacements": 266,
+  "funnel": [
+    [
+      "segmented",
+      1263
+    ],
+    [
+      "length",
+      1155
+    ],
+    [
+      "language",
+      1118
+    ],
+    [
+      "toxicity",
+      1088
+    ],
+    [
+      "refusal",
+      1062
+    ],
+    [
+      "boilerplate",
+      1039
+    ],
+    [
+      "exact_dedup",
+      628
+    ],
+    [
+      "near_dedup",
+      524
+    ],
+    [
+      "diversity_sample",
+      400
+    ]
+  ],
+  "filter_reasons": {
+    "assistant_refusal": 26,
+    "boilerplate_response": 23,
+    "not_english": 37,
+    "prompt_too_short": 104,
+    "response_too_short": 4,
+    "toxic_language": 30
+  },
+  "exact_duplicates_removed": 411,
+  "near_duplicates_removed": 104,
+  "near_duplicate_clusters": 67,
+  "diversity": {
+    "k": 20,
+    "cluster_sizes_before": [
+      28,
+      46,
+      25,
+      37,
+      21,
+      28,
+      40,
+      32,
+      18,
+      26,
+      21,
+      25,
+      43,
+      29,
+      19,
+      29,
+      18,
+      16,
+      8,
+      15
+    ],
+    "cluster_sizes_after": [
+      22,
+      22,
+      22,
+      22,
+      21,
+      22,
+      22,
+      22,
+      18,
+      22,
+      21,
+      22,
+      22,
+      22,
+      19,
+      22,
+      18,
+      16,
+      8,
+      15
+    ],
+    "clusters_covered_after": 20,
+    "entropy_before": 0.9773,
+    "entropy_after": 0.994,
+    "largest_cluster_share_before": 0.0878,
+    "largest_cluster_share_after": 0.055
+  },
+  "groups": 202,
+  "splits": {
+    "train": 396,
+    "val": 40,
+    "test": 39
+  },
+  "augmented_rows": 75,
+  "augmenter": "offline-rules-v1",
+  "category_counts": {
+    "train": {
+      "audio": 66,
+      "battery": 66,
+      "connectivity": 66,
+      "firmware": 66,
+      "returns": 66,
+      "setup": 66
+    },
+    "val": {
+      "audio": 6,
+      "battery": 5,
+      "connectivity": 6,
+      "firmware": 8,
+      "returns": 7,
+      "setup": 8
+    },
+    "test": {
+      "audio": 6,
+      "battery": 5,
+      "connectivity": 6,
+      "firmware": 8,
+      "returns": 6,
+      "setup": 8
+    }
+  },
+  "tokens": {
+    "train": {
+      "examples": 396,
+      "total": 46671,
+      "mean": 117.9,
+      "max": 162
+    },
+    "val": {
+      "examples": 40,
+      "total": 4319,
+      "mean": 108.0,
+      "max": 149
+    },
+    "test": {
+      "examples": 39,
+      "total": 4460,
+      "mean": 114.4,
+      "max": 137
+    }
+  },
+  "length_words_final": {
+    "prompt": {
+      "min": 6,
+      "median": 14,
+      "max": 30,
+      "mean": 15.7
+    },
+    "response": {
+      "min": 17,
+      "median": 40,
+      "max": 61,
+      "mean": 38.6
+    }
+  },
+  "leakage_original_rows": {
+    "groups_in_multiple_splits": 0,
+    "texts_in_multiple_splits": 0
+  },
+  "leakage_including_augmented": {
+    "groups_in_multiple_splits": 0,
+    "texts_in_multiple_splits": 0
+  },
+  "validation": {
+    "train": {
+      "lines": 396,
+      "valid": 396,
+      "errors": 0
+    },
+    "val": {
+      "lines": 40,
+      "valid": 40,
+      "errors": 0
+    },
+    "test": {
+      "lines": 39,
+      "valid": 39,
+      "errors": 0
+    }
+  },
+  "config": {
+    "near_dup_threshold": 0.8,
+    "family_threshold": 0.6,
+    "diversity_budget": 400,
+    "diversity_k": 20,
+    "split_ratios": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "augment": true,
+    "augment_target_per_category": null,
+    "seed": 13
+  },
+  "runtime_seconds_generate_plus_build": 3.59
+}
